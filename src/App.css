@@ -1,0 +1,13 @@
+ .comp{
+  color: aliceblue;
+ }
+
+ button{
+  background-color: rgb(0, 0, 0);
+  width: 100px;
+  height: 40px;
+  border-radius: 10px;
+  color: rgb(255, 255, 255);
+  cursor: pointer;
+
+ }
